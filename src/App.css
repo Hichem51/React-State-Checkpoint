@@ -1,0 +1,78 @@
+.App {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 32px;
+  text-align: center;
+  background-color: #f4f7fb;
+}
+
+.profile-container {
+  width: 100%;
+  max-width: 720px;
+  padding: 32px;
+  border-radius: 8px;
+  background-color: white;
+  box-shadow: 0 12px 32px rgba(15, 23, 42, 0.12);
+}
+
+h1 {
+  margin: 0 0 24px;
+  color: #172033;
+}
+
+button {
+  padding: 12px 20px;
+  border: 0;
+  border-radius: 6px;
+  color: white;
+  background-color: #2563eb;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.profile-card {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  margin-top: 28px;
+  text-align: left;
+}
+
+.profile-card img {
+  width: 180px;
+  height: 220px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.profile-card h2 {
+  margin: 0 0 12px;
+  color: #172033;
+}
+
+.profile-card p {
+  margin: 0 0 16px;
+  color: #475569;
+  line-height: 1.6;
+}
+
+.profile-card h3 {
+  margin: 0;
+  color: #2563eb;
+}
+
+.timer {
+  margin: 28px 0 0;
+  color: #475569;
+  font-weight: 600;
+}
+
+@media (max-width: 640px) {
+  .profile-card {
+    flex-direction: column;
+    text-align: center;
+  }
+}
